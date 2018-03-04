@@ -4,4 +4,7 @@
 	O projeto foi desenvolvido para controlar e gerir tarefas de impressão para uma empresa seja ela particular ou privada. Com a missão de diminuir gastos com quantidade de impressões e/ou com recursos.
 	Além de seervir como gestor de impressão, o IFSUP controla e gerencia o uso do recurso de impressão que muitos funcionários abusam.</p><p>
 	Segue abaixo uma imagem ilustrativa do agente rodando no Windows 10 e sua comunicação estrutural.
-</p><p>
+</p>
+<p>
+![](https://imageshack.com/a/img924/8751/bUdn4c.png)
+</p>

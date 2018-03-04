@@ -6,5 +6,5 @@
 	Segue abaixo uma imagem ilustrativa do agente rodando no Windows 10 e sua comunicação estrutural.
 </p>
 <p>
-![](https://imageshack.com/a/img924/8751/bUdn4c.png)
+<img src="https://imageshack.com/a/img924/8751/bUdn4c.png">
 </p>

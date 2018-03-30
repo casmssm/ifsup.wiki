@@ -1,0 +1,4 @@
+<p>
+Gerir os recursos de impressão de TI além de atender a organização, diminuir gastos com recursos de impressão como papeis, tinta, manutenção e controlar as jobs de impressão.
+Além de permitir identificar uso excessivo ou até abusivo dos recursos de impressão.
+</p>

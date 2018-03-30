@@ -12,7 +12,7 @@ IFSUP = Instituto Federal do Sul de Minas Gerais Universal Printer (nome meio co
 </p>
 <p>
 <img src="https://imageshack.com/a/img923/2608/h5AtHH.png">
-</p>
+
 
 <poem>
 Resumindo, o IFSUP é um sistema de controle de impressão para gestão de quotas e relatórios com o objetivo de sanar problemas com o SPOOL das estações de trabalho dos clientes e documentar toda tarefa de impressão, assim como controlar as permissões e restrições de impressão.

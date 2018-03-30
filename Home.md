@@ -13,15 +13,21 @@ IFSUP = Instituto Federal do Sul de Minas Gerais Universal Printer (nome meio co
 <p>
 <img src="https://imageshack.com/a/img923/2608/h5AtHH.png">
 </p>
+
 <p>
 Resumindo, o IFSUP é um sistema de controle de impressão para gestão de quotas e relatórios com o objetivo de sanar problemas com o SPOOL das estações de trabalho dos clientes e documentar toda tarefa de impressão, assim como controlar as permissões e restrições de impressão.
 
 Recursos utilizados para seu desenvolvimento:
 
+
 Visual Studio Community 2015
+
 Python 2.7
+
 CUPS
+
 MySQL ou MariaDB
+
 LDAP
 SAMBA (>=4.6.2, https://download.samba.org/pub/samba/)
 Tea4Cups (CUPS-Plugin >=3.12, http://www.pykota.com/software/tea4cups/download)

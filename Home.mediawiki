@@ -19,15 +19,12 @@ Resumindo, o IFSUP é um sistema de controle de impressão para gestão de quota
 
 Recursos utilizados para seu desenvolvimento:
 
-
+<poem>
 Visual Studio Community 2015
-
 Python 2.7
-
 CUPS
-
+</poem>
 MySQL ou MariaDB
-
 LDAP
 SAMBA (>=4.6.2, https://download.samba.org/pub/samba/)
 Tea4Cups (CUPS-Plugin >=3.12, http://www.pykota.com/software/tea4cups/download)
